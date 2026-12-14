@@ -1,12 +1,12 @@
--- Builds the whole project. Run it from the repository root:
+-- Builds the tables, loads the sample data and runs the practice queries.
+-- From the repository folder, inside the mysql client:
 --
---     mysql -u root -p
+--     mysql> CREATE DATABASE fireship_exercise;
+--     mysql> USE fireship_exercise;
 --     mysql> source run_all.sql
 --
--- (Use `source` instead of `<` redirection so it also works in Windows PowerShell.)
--- Before the first run, generate the data:  python scripts/generate_seed.py
+-- (`source` also works in Windows PowerShell, unlike `<` redirection.)
 
-source sql/01_schema.sql
-source sql/02_seed.sql
-source sql/03_logic.sql
-source sql/06_data_quality.sql
+source schema.sql
+source data.sql
+source queries.sql
